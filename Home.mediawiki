@@ -1,0 +1,196 @@
+C++ LANGUAGE
+
+Basic concepts
+
+Comments
+ASCII chart
+Names and identifiers
+  Identifiers
+    in declarations
+    in expressions
+      unqualified identifiers
+      qualified identifiers
+  Names
+  Unicode characters in identifiers
+Types - Fundamental types
+  Types
+    Types classification
+    Type naming
+   Elaborated type specifier
+     static type
+     dynamic type
+     incomplete type
+  Fundamental types
+    Void type
+    Boolean type
+    Character types
+    Integer types
+      modifiers
+      signedness
+      size
+      properties
+      data models
+    Floating -point types  
+      properties
+    Range of values
+    Keywords 
+Object - Scope - Lifetime
+  Object
+    Object representation and value representation
+    Subobjects
+    Polymorphic objects
+    Strict aliasing
+    Alignment
+  Scope
+    Black scope
+    Function parameter scope
+    Function scope
+    Namespace scope
+    Class scope
+    Enumeration scope
+    Template parameter scope
+    Point of declaration
+  Liftime
+    Temporary object liferime
+    Storage reuse
+    Access outside of line  
+Definitions and ODR
+  One definition rule
+  ODR-use
+Name lookup
+  Types of looup
+    Qualified name lookup
+      Enumerators
+      Class members
+      Namespace members
+    Unqualified name lookup
+      File scope
+      Namespace scope
+      Definition outside of its namespace
+      Non-member function definition 
+      Class definition 
+      Injected class name
+      Member function definition
+      Friend function definition
+      Friend function declaration
+      Default argument
+      Static data member definition
+      Enumerator declaration
+      Catch clause of a function-try block
+      Overloaded operator
+      Template definition
+      Template name
+      Member of a class template outside of template
+    Argument-dependent lookup
+  qualified - unqualified
+Memory model and data races
+Phases of translation
+  Phase 1
+  Phase 2
+  Phase 3
+  Phase 4
+  Phase 5
+  Phase 6
+  Phase 7
+  Phase 8
+  Phase 9
+The main() function
+
+C++ KEYWORDS:
+
+PREPROCSSOR
+  #if - #ifdef - #ifndef
+  #define - # - ## - #include
+  #error - #pragma - #line
+
+EXPRESSION:
+  Operators
+    Common operators
+    Special operators
+   Conversions
+   Memory allocation
+   Other
+  Primary expressions
+  Literals
+  Unevaluated expressions
+  Discarded-value expressions
+  
+  Value categories
+    Primary categories
+      lvalue
+      prvalue
+      xvalue
+    Mixed categories
+      glvalue
+      rvalue
+    Special categories
+      Pending member function call
+      Void expressions
+      Bit fields
+
+  Evaluation order and sequencing
+    
+  Constant expressions
+      Core constant expressions
+      Integral constant expression
+      Converted constant expression
+      Constant expression
+    Operators
+      assignment - arithmetic 
+        Assignment operators
+          builtin direct assignment
+          builtin compound assignment
+        Arithmetic operators
+          conversion
+          overflows
+          Floating-point environment
+          Floating-point contraction
+         Unary arithmetic operators
+         Additive operators
+         Multiplicative operators
+         Bitwise logic operators
+         Bitwise shift operators
+          Standard library
+            Unary arithmetic operators
+            Additive operators
+            Multiplicative operators
+            Bitwise logic operators
+            Bitwise shift operators
+            Stream insertion/extraction operators
+     
+      Increment and decrement 
+        Increment/decrement operators
+          Built-in prefix operators
+          Built-in postfix operators
+         Standard library
+           overloads for arithmetic types
+           overloads for iterator types
+     
+      logical - comparison
+        Logical operators 
+        Standard library
+      Comparison  
+        Comparison operators
+          Two-way comparison
+          Arithmetic comparison operators
+          Pointer comparison operators
+          Three-way comparison
+         Standard library
+
+      member access and indirection 
+      call, comma, ternary 
+      sizeof - alignof(C++11)
+      new - delete - typeid
+  Operator overloading
+  Default comparisons(C++20)
+  Operator precedence
+  Conversions
+    implicit - explicit - user-defined 
+    static_cast - dynamic_cast
+    const_cast - reinterpret_cast
+  Literals
+    boolean - integer - floating 
+    character - string 
+    nullptr(C++11)
+    user-defined (C++11)
+
